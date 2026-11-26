@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "slug": "smoke",
+  "lang": "es",
+  "style": "claro",
+  "brand": {
+   "name": "x",
+   "logo": null
+  },
+  "music": false
+ },
+ "voice": {
+  "engine": "kokoro",
+  "voice": "em_alex"
+ },
+ "script": "¿Tienes un agente de IA y quieres que funcione de verdad? Te presentamos el Evaluador de Agentes. Y estos son los cinco pasos. Uno: cierra un PRD claro. Define qué debe hacer tu agente, y qué no. Dos: genera un dataset con las preguntas a evaluar. Usuarios y agentes simulados conversan, y de ahí salen casos realistas. Tres: configura las pruebas, con los indicadores que quieres medir y evaluar. Comprobaciones exactas, y un juez de IA para lo que no tiene una única respuesta correcta. Cuatro: ejecútalas de forma automática. Un solo comando, y todas las conversaciones se prueban solas. Cinco: recibe un informe con la criticidad de cada fallo, para revisar primero lo importante. Así compruebas cada versión de tu agente antes de lanzarla. Tu agente llega a producción con confianza, no con suerte. ¿Quieres un vídeo como este de tu producto? Habla con Chicharro.",
+ "scenes": [
+  {
+   "type": "hook",
+   "kind": "stat",
+   "stat": {
+    "value": 42,
+    "suffix": " %",
+    "label": "dato de prueba",
+    "say": "tienes",
+    "endSay": "verdad"
+   },
+   "failSay": "verdad"
+  },
+  {
+   "type": "steps",
+   "mapSay": "estos",
+   "drawSay": "cinco",
+   "label": "",
+   "numbering": "none",
+   "items": [
+    {
+     "say": "uno",
+     "title": "Momento",
+     "icon": "lightbulb",
+     "card": {
+      "icon": "lightbulb",
+      "title": "Momento",
+      "blocks": [
+       {
+        "kind": "moment",
+        "icon": "rocket",
+        "title": "Gran idea",
+        "text": "con una frase",
+        "say": "cierra"
+       }
+      ]
+     }
+    },
+    {
+     "say": "dos",
+     "title": "Cifra",
+     "icon": "chart-no-axes-column",
+     "card": {
+      "icon": "chart-no-axes-column",
+      "title": "Cifra y barras",
+      "blocks": [
+       {
+        "kind": "stat",
+        "value": 7.5,
+        "suffix": "x",
+        "label": "más rápido",
+        "say": "dataset",
+        "endSay": "evaluar"
+       },
+       {
+        "kind": "bars",
+        "say": "preguntas",
+        "values": [
+         {
+          "v": 0.4,
+          "tone": "bad"
+         },
+         {
+          "v": 0.9,
+          "tone": "good"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "say": "tres",
+     "title": "Duelo",
+     "icon": "swords",
+     "card": {
+      "icon": "swords",
+      "title": "Duelo",
+      "blocks": [
+       {
+        "kind": "duel",
+        "rows": [
+         {
+          "l": "Antes",
+          "r": "Después",
+          "sayL": "configura",
+          "sayR": "pruebas"
+         }
+        ]
+       },
+       {
+        "kind": "beforeafter",
+        "before": "Sin revisar",
+        "after": "Revisado",
+        "beforeSay": "indicadores",
+        "say": "juez"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "say": "quieres",
+   "bubble": "Prueba",
+   "button": "Botón",
+   "buttonSay": "habla",
+   "character": "avatar",
+   "avatar": {
+    "beard": false,
+    "glasses": true,
+    "hairStyle": "long",
+    "hair": "#7A3B1D",
+    "skin": "#F0C4A0",
+    "shirt": "#FF8A3D"
+   }
+  }
+ ]
+}

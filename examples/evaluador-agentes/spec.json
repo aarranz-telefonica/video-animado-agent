@@ -1,0 +1,366 @@
+{
+ "meta": {
+  "slug": "evaluador-agentes",
+  "lang": "es",
+  "style": "azul-corporativo",
+  "brand": {
+   "name": "",
+   "logo": null
+  },
+  "music": true,
+  "sfx": true,
+  "captions": true,
+  "highlight": [
+   "agente",
+   "IA",
+   "funcione",
+   "verdad",
+   "cinco",
+   "pasos",
+   "PRD",
+   "claro",
+   "dataset",
+   "preguntas",
+   "simulados",
+   "realistas",
+   "pruebas",
+   "indicadores",
+   "juez",
+   "automática",
+   "comando",
+   "informe",
+   "criticidad",
+   "fallo",
+   "importante",
+   "confianza",
+   "suerte",
+   "vídeo",
+   "nosotros",
+   "Uno",
+   "Dos",
+   "Tres",
+   "Cuatro",
+   "hacer",
+   "no",
+   "exactas",
+   "correcta",
+   "solas",
+   "Evaluador",
+   "Agentes"
+  ]
+ },
+ "voice": {
+  "engine": "kokoro",
+  "voice": "em_alex"
+ },
+ "script": "¿Tienes un agente de IA y quieres que funcione de verdad? Te presentamos el Evaluador de Agentes. Y estos son los cinco pasos. Uno: cierra un PRD claro. Define qué debe hacer tu agente, y qué no. Dos: genera un dataset con las preguntas a evaluar. Usuarios y agentes simulados conversan, y de ahí salen casos realistas. Tres: configura las pruebas, con los indicadores que quieres medir y evaluar. Comprobaciones exactas, y un juez de IA para lo que no tiene una única respuesta correcta. Cuatro: ejecútalas de forma automática. Un solo comando, y todas las conversaciones se prueban solas. Cinco: recibe un informe con la criticidad de cada fallo, para revisar primero lo importante. Así compruebas cada versión de tu agente antes de lanzarla. Tu agente llega a producción con confianza, no con suerte. ¿Quieres un vídeo como este de tu producto? Habla con nosotros.",
+ "scenes": [
+  {
+   "type": "hook",
+   "kind": "chat-fail",
+   "title": "Tu agente de IA",
+   "user": "¿Qué tarifa tengo?",
+   "bot": "Tu tarifa es: pizza",
+   "userSay": "quieres",
+   "botSay": "funcione",
+   "failSay": "verdad"
+  },
+  {
+   "type": "title",
+   "say": "te",
+   "kicker": "Te presentamos el",
+   "name": "Evaluador",
+   "name2": "de Agentes"
+  },
+  {
+   "type": "steps",
+   "mapSay": "estos",
+   "drawSay": "cinco",
+   "label": "Paso",
+   "numbering": "up",
+   "items": [
+    {
+     "say": "uno",
+     "title": "PRD",
+     "card": {
+      "icon": "file-text",
+      "title": "PRD del agente",
+      "say": "cierra",
+      "blocks": [
+       {
+        "kind": "lines",
+        "say": "cierra",
+        "stamp": {
+         "text": "CERRADO",
+         "say": "claro"
+        }
+       },
+       {
+        "kind": "rows",
+        "items": [
+         {
+          "text": "Qué debe hacer",
+          "tone": "good",
+          "say": "debe"
+         },
+         {
+          "text": "Qué NO debe hacer",
+          "tone": "bad",
+          "say": "qué#2"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "say": "dos",
+     "title": "Dataset",
+     "card": {
+      "icon": "database",
+      "title": "Preguntas a evaluar",
+      "say": "dataset",
+      "blocks": [
+       {
+        "kind": "rows",
+        "finalize": {
+         "say": "realistas"
+        },
+        "items": [
+         {
+          "text": "¿Cómo cambio de tarifa?",
+          "say": "preguntas"
+         },
+         {
+          "text": "¿Cuánto debo este mes?"
+         },
+         {
+          "text": "No tengo cobertura",
+          "say": "evaluar"
+         },
+         {
+          "text": "Quiero darme de baja",
+          "say": "casos"
+         }
+        ]
+       },
+       {
+        "kind": "chat",
+        "bubbles": [
+         {
+          "who": "user",
+          "text": "¿Mi factura?",
+          "say": "usuarios"
+         },
+         {
+          "who": "bot",
+          "text": "Te ayudo",
+          "say": "agentes"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "say": "tres",
+     "title": "Pruebas",
+     "card": {
+      "icon": "sliders-horizontal",
+      "title": "Indicadores",
+      "say": "configura",
+      "blocks": [
+       {
+        "kind": "toggles",
+        "items": [
+         {
+          "label": "Exactitud",
+          "say": "indicadores",
+          "level": 0.9
+         },
+         {
+          "label": "Tono",
+          "say": "medir",
+          "level": 0.7
+         },
+         {
+          "label": "Seguridad",
+          "say": "evaluar",
+          "level": 0.85
+         }
+        ]
+       },
+       {
+        "kind": "chips",
+        "items": [
+         {
+          "icon": "circle-check",
+          "text": "Comprobación exacta",
+          "color": "#1FBE72",
+          "say": "comprobaciones"
+         },
+         {
+          "icon": "gavel",
+          "text": "Juez de IA",
+          "say": "juez"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "say": "cuatro",
+     "title": "Ejecución",
+     "card": {
+      "icon": "play",
+      "title": "Ejecución automática",
+      "say": "ejecútalas",
+      "blocks": [
+       {
+        "kind": "terminal",
+        "title": "Ejecución automática",
+        "command": "aet run",
+        "openSay": "ejecútalas",
+        "say": "comando",
+        "spinEndSay": "solas"
+       },
+       {
+        "kind": "progress",
+        "say": "conversaciones",
+        "endSay": "solas"
+       },
+       {
+        "kind": "rows",
+        "items": [
+         {
+          "text": "Pedir factura",
+          "tone": "good",
+          "say": "conversaciones"
+         },
+         {
+          "text": "Darse de baja",
+          "tone": "bad",
+          "say": "prueban"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "say": "cinco",
+     "title": "Informe",
+     "card": {
+      "icon": "clipboard-check",
+      "title": "Informe de pruebas",
+      "say": "recibe",
+      "blocks": [
+       {
+        "kind": "bars",
+        "say": "informe",
+        "values": [
+         {
+          "v": 0.68,
+          "tone": "good"
+         },
+         {
+          "v": 0.86,
+          "tone": "good"
+         },
+         {
+          "v": 0.5,
+          "tone": "bad"
+         },
+         {
+          "v": 0.77,
+          "tone": "good"
+         },
+         {
+          "v": 0.59,
+          "tone": "warn"
+         },
+         {
+          "v": 0.91,
+          "tone": "good"
+         }
+        ]
+       },
+       {
+        "kind": "rows",
+        "reorder": {
+         "say": "primero",
+         "order": [
+          1,
+          2,
+          0
+         ],
+         "hit": {
+          "say": "importante",
+          "index": 1
+         }
+        },
+        "items": [
+         {
+          "tag": "BAJO",
+          "tagTone": "good",
+          "text": "Respuesta lenta",
+          "say": "criticidad"
+         },
+         {
+          "tag": "CRÍTICO",
+          "tone": "bad",
+          "text": "Datos inventados"
+         },
+         {
+          "tag": "MEDIO",
+          "tagTone": "warn",
+          "text": "Tono fuera de marca",
+          "say": "fallo"
+         }
+        ]
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "recap",
+   "say": "así",
+   "checkSay": "compruebas"
+  },
+  {
+   "type": "closing",
+   "say": "llega",
+   "title": "En producción",
+   "titleSay": "producción",
+   "good": {
+    "text": "Confianza",
+    "icon": "shield-check",
+    "say": "confianza"
+   },
+   "bad": {
+    "text": "Suerte",
+    "icon": "clover",
+    "say": "suerte"
+   }
+  },
+  {
+   "type": "cta",
+   "say": "quieres",
+   "bubble": "¿Un vídeo así de tu producto?",
+   "button": "Habla con nosotros",
+   "buttonSay": "habla",
+   "icon": "phone",
+   "character": "avatar",
+   "avatar": {
+    "beard": true,
+    "hair": "#2A1A12",
+    "skin": "#D9A27E",
+    "shirt": "#F4F4F2",
+    "eyes": "#6C8E86"
+   }
+  }
+ ]
+}

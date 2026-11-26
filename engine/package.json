@@ -1,0 +1,16 @@
+{
+  "name": "video-animado-engine",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Motor que convierte un spec.json + la voz en un vídeo vertical 100 % animado (HyperFrames).",
+  "scripts": { "doctor": "node cli.mjs doctor" },
+  "dependencies": {
+    "hyperframes": "0.9.98",
+    "gsap": "3.12.5",
+    "lucide-static": "^1.81.0",
+    "ffmpeg-static": "^5.2.0",
+    "@ffprobe-installer/ffprobe": "^2.1.2"
+  },
+  "engines": { "node": ">=22" }
+}

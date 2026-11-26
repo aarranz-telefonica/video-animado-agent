@@ -1,0 +1,11 @@
+{
+  "name": "video-animado-marketplace",
+  "owner": { "name": "aarranz-telefonica" },
+  "plugins": [
+    {
+      "name": "video-animado",
+      "source": "./",
+      "description": "Director de animación: crea vídeos verticales 100 % animados con voz en off a partir de unas pocas preguntas."
+    }
+  ]
+}

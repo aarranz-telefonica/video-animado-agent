@@ -1,0 +1,10 @@
+{
+  "name": "video-animado",
+  "version": "1.0.0",
+  "description": "Agente que crea vídeos verticales 100 % animados en 2D con voz en off (reels, TikTok, Shorts): entrevista corta, guion, voz gratis, animación sincronizada con la voz, efectos, música y MP4 con y sin subtítulos.",
+  "license": "MIT",
+  "keywords": ["video", "animacion", "reels", "tiktok", "shorts", "hyperframes", "voz-en-off"],
+  "skills": "./skills",
+  "agents": "./agents",
+  "commands": "./commands"
+}

@@ -1,0 +1,33 @@
+# dependencias e instalaciones locales (las crea scripts/setup.sh)
+node_modules/
+.venv/
+.npm-cache/
+engine/.bin/
+# efectos y música de Mixkit: licencia gratuita, no redistribuible suelta → se descargan con setup.sh
+engine/sfx/
+# tus vídeos
+videos/
+# archivos generados dentro de cualquier proyecto
+**/index.html
+**/sfx.json
+**/snaps/
+**/.mezcla/
+**/.hyperframes/
+**/hyperframes.json
+**/meta.json
+**/assets/mezcla.wav
+**/assets/gsap.min.js
+**/assets/brand/
+**/prueba.mp4
+**/*.mp4
+.DS_Store
+# (examples/*/assets/voz.wav y transcripcion.json SÍ se suben: así los ejemplos se montan sin generar la voz)
+!engine/templates/hyperframes.json
+!engine/templates/meta.json
+
+# el logo del preset de marca es código fuente del motor (los de proyectos se ignoran arriba)
+!engine/assets/brand/
+# la prueba de bloques reutiliza la voz del ejemplo (la copia smoke.sh)
+tests/smoke/assets/
+tests/smoke/transcripcion.json
+tests/smoke/guion.txt

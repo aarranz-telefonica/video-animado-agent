@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "slug": "prompt-novato-vs-pro",
+  "lang": "es",
+  "style": "oscuro-neon",
+  "brand": {
+   "name": "@tucuenta",
+   "logo": null
+  },
+  "music": true,
+  "sfx": true,
+  "highlight": [
+   "novato",
+   "pro",
+   "Ronda",
+   "contexto",
+   "formato",
+   "revisión",
+   "gana",
+   "trucos",
+   "Sígueme",
+   "PROMPT",
+   "prompts"
+  ]
+ },
+ "voice": {
+  "engine": "kokoro",
+  "voice": "ef_dora"
+ },
+ "script": "¿Escribes prompts como un novato o como un pro? Ronda uno: el contexto. El novato pide un resumen sin más. El pro cuenta quién eres y para qué lo quieres. Ronda dos: el formato. El novato deja que la IA decida. El pro pide tabla, tono y longitud. Ronda tres: la revisión. El novato copia y pega. El pro revisa y pide mejoras. Así gana el pro. ¿Quieres más trucos como este? Sígueme y comenta la palabra PROMPT.",
+ "scenes": [
+  {
+   "type": "hook",
+   "kind": "big-question",
+   "icon": "swords",
+   "text": "¿Novato o pro?",
+   "failSay": "pro",
+   "noFail": true
+  },
+  {
+   "type": "steps",
+   "label": "Ronda",
+   "numbering": "up",
+   "items": [
+    {
+     "say": "uno",
+     "title": "Contexto",
+     "card": {
+      "icon": "swords",
+      "title": "Novato vs Pro",
+      "say": "contexto",
+      "blocks": [
+       {
+        "kind": "duel",
+        "rows": [
+         {
+          "l": "Hazme un resumen",
+          "r": "Te explico mi caso",
+          "sayL": "novato",
+          "sayR": "pro#1"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "say": "dos",
+     "title": "Formato",
+     "card": {
+      "icon": "swords",
+      "title": "Novato vs Pro",
+      "say": "formato",
+      "blocks": [
+       {
+        "kind": "duel",
+        "rows": [
+         {
+          "l": "Lo que salga",
+          "r": "Tabla, tono y longitud",
+          "sayL": "novato",
+          "sayR": "pro"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "say": "tres",
+     "title": "Revisión",
+     "card": {
+      "icon": "swords",
+      "title": "Novato vs Pro",
+      "say": "revisión",
+      "blocks": [
+       {
+        "kind": "duel",
+        "rows": [
+         {
+          "l": "Copia y pega",
+          "r": "Revisa y mejora",
+          "sayL": "novato",
+          "sayR": "pro"
+         }
+        ]
+       },
+       {
+        "kind": "beforeafter",
+        "before": "Respuesta sin revisar",
+        "after": "Respuesta pulida",
+        "beforeSay": "copia",
+        "say": "mejoras"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "type": "closing",
+   "say": "así",
+   "title": "Gana el pro",
+   "titleSay": "gana",
+   "good": {
+    "text": "Pro",
+    "icon": "trophy",
+    "say": "pro"
+   },
+   "bad": {
+    "text": "Novato",
+    "icon": "sprout",
+    "say": "gana"
+   },
+   "travelLead": 0.9
+  },
+  {
+   "type": "cta",
+   "say": "quieres",
+   "bubble": "¿Más trucos como este?",
+   "button": "Comenta PROMPT",
+   "buttonSay": "comenta",
+   "icon": "message-circle",
+   "character": "robot"
+  }
+ ]
+}
